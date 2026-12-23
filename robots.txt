@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/sitemap.xml
