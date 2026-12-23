@@ -201,6 +201,7 @@ Tevau's **US Corporate Card** is currently positioned as **upcoming / pre-order*
 - [Global Fiat Corporate Accounts & Multi-Bank Card Rails for OTC Desks](./guides/02-otc-desks-global-fiat-corporate-accounts.md)
 - [Co-Branded Crypto Cards & NFC Payment Rings for Web3 Communities](./guides/03-web3-communities-nfc-payment-rings.md)
 - [Mastercard Principal Membership vs. Visa BIN Sponsorship: Avoiding Freezes](./guides/04-avoiding-bin-freezes-bin-sponsorship-guide.md)
+- [Apple Pay & Google Pay Tokenization for White-Label Crypto Cards (2026–2027)](./guides/2026-12-23-apple-pay-google-pay-crypto-card-tokenization-api.md)
 
 ---
 
@@ -213,7 +214,7 @@ If you are building a wallet, exchange, OTC desk, payment platform, or Web3 comm
 * API sandbox access & Shared-Token KYC documentation, or
 * Direct institutional BD routing (skipping the generic support queue) for tailored quotes, global fiat corporate accounts, or NFC payment ring customization,
 
-reach out directly on Telegram: **[`@wayne5346`](https://t.me/wayne5346)**.
+reach out directly on Telegram: **[`@wayne5346`](https://t.me/wayne5346)** or X (Twitter): **[`@wayne_tevau`](https://x.com/wayne_tevau)**.
 
 ---
 
