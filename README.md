@@ -202,6 +202,7 @@ Tevau's **US Corporate Card** is currently positioned as **upcoming / pre-order*
 - [Co-Branded Crypto Cards & NFC Payment Rings for Web3 Communities](./guides/03-web3-communities-nfc-payment-rings.md)
 - [Mastercard Principal Membership vs. Visa BIN Sponsorship: Avoiding Freezes](./guides/04-avoiding-bin-freezes-bin-sponsorship-guide.md)
 - [Apple Pay & Google Pay Tokenization for White-Label Crypto Cards (2026–2027)](./guides/2026-12-23-apple-pay-google-pay-crypto-card-tokenization-api.md)
+- [Codego alternatives for crypto wallets that already have an app](./guides/2026-12-24-codego-alternatives-crypto-card-issuing-api.md) · [Cost calculator](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/codego-alternatives-crypto-card-issuing-api.html#calculator)
 - [Sumsub vs. Jumio vs. Shufti Shared-Token KYC for White-Label Crypto Cards (2026–2027)](./guides/2026-12-24-sumsub-vs-jumio-vs-shufti-shared-token-kyc-crypto-cards.md)
 
 ---
