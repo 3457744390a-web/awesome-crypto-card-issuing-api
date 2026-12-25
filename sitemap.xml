@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -33,5 +33,9 @@
   <url>
     <loc>https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/codego-alternatives-crypto-card-issuing-api.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/crypto-card-issuing-api-bulk-vs-direct-shipping.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>

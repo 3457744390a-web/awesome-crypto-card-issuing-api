@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto Card Issuing API 2026–2027 — Bulk vs Direct Shipping</title><link rel="canonical" href="https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/crypto-card-issuing-api-bulk-vs-direct-shipping.html">
+<meta name="description" content="Compare bulk and direct shipping for physical crypto cards. Model two quotes, find the break-even order count and test a partial shipment before launch."><meta name="author" content="Wayne">
+<meta property="og:title" content="Crypto Card Issuing API 2026–2027 — Bulk vs Direct Shipping"><meta property="og:description" content="Compare bulk and direct shipping for physical crypto cards. Model two quotes, find the break-even order count and test a partial shipment before launch.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can we start with virtual cards only?", "acceptedAnswer": {"@type": "Answer", "text": "Tevau supports on-demand virtual issuance. Confirm the physical design, minimum print run and eligible delivery destinations separately before displaying an order button."}}, {"@type": "Question", "name": "Does a supported shipping address mean the resident can get a card?", "acceptedAnswer": {"@type": "Answer", "text": "A courier can deliver to an address even when the issuing program cannot onboard that resident. Check applicant eligibility for the proposed BIN and confirm the delivery route as a separate step."}}, {"@type": "Question", "name": "How should we budget for returns?", "acceptedAnswer": {"@type": "Answer", "text": "Ask who pays for return postage, replacement plastic and the second dispatch. If six returns each cost an extra $15, add $90 to that route’s monthly estimate. Compare both routes using the same definition of a completed delivery."}}, {"@type": "Question", "name": "Can we use one price for every country?", "acceptedAnswer": {"@type": "Answer", "text": "Request separate courier rates by destination. Multiply each rate by the number of envelopes for that route, then add monthly service charges once. Recalculate if your mix shifts toward more expensive routes."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162e31;background:#fcfbf7;font-family:system-ui,-apple-system,sans-serif}nav,.head{display:flex;align-items:center;justify-content:space-between;gap:10px}nav{max-width:1080px;margin:0 auto;padding:22px 0;border-bottom:1px solid #cbd5ce;font-size:14px}nav b{font-size:19px;letter-spacing:-.5px}nav span,.head span,.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}nav span{padding:6px 10px;border:1px solid #bdcfc6;border-radius:4px}article{max-width:790px;margin:0 auto;padding:52px 0 74px;line-height:1.63;font-family:Georgia,serif;font-size:20px}h1,h2,h3,.eyebrow,.note,table,.widget,.cta{font-family:system-ui,-apple-system,sans-serif}h1,h2,h3{letter-spacing:-.035em;text-wrap:balance;line-height:1.15}h1{font-size:clamp(36px,5vw,57px);margin:18px 0 28px}h2{margin:48px 0 18px;font-size:31px}h3{font-size:22px;margin:32px 0 10px}p{margin:0 0 19px}a{color:#006854;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{color:#a04726}.eyebrow{color:#006854}.note{padding:15px 0;border-block:1px solid #d9e0d8;font-size:14px;color:#506266}.table{overflow-x:auto;margin:22px 0 28px}table{font-size:15px;line-height:1.55;border-collapse:collapse;width:100%}td,th{padding:15px 14px;border-bottom:1px solid #ccd8d2;vertical-align:top;text-align:left}th{background:#143e3b;color:white;font-size:14px}td:first-child{font-weight:650}td:first-child,th:first-child{width:19%}td:nth-child(2){width:41%}tr:nth-child(even){background:#f1f4ef}
+ @media(max-width:860px){article{padding:30px 5vw 45px}}
+ h1{font-size:clamp(33px,5vw,52px)}.tool,.cta,.brief{background:#e3f1e9;border-radius:12px;padding:26px;font:17px/1.5 system-ui;margin:32px 0}
+ .brief{margin-bottom:0;border-radius:12px 12px 0 0;padding-bottom:14px}.cta{margin-top:0;padding-top:0;border-radius:0 0 12px 12px}
+ .cap{font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:1px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+ .tool h2{margin:16px 0}.tool label{display:block;font-size:14px;font-weight:550;margin:10px 0}
+ .tool button,.tool input{color:inherit;font:inherit;border:1px solid #77998e;padding:9px;border-radius:6px}
+ .tool input{display:block;width:100%;font-size:17px;margin-top:3px}.tool input:invalid{outline:2px solid #a04325}
+ .tool button{background:transparent;cursor:pointer;letter-spacing:0;text-transform:none}.plans{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+ .tool fieldset{border:1px solid #8aa99f;min-width:0;border-radius:8px;padding:4px 14px 14px}.tool legend,.tool output{font-weight:700}.tool strong{font-size:23px;overflow-wrap:anywhere;color:#005d4f}
+ table{table-layout:fixed}table:last-of-type td:nth-child(2){width:auto}td,th{overflow-wrap:anywhere}table:nth-of-type(2) th:first-child{width:24%}table:nth-of-type(2) th:last-child{width:29%}
+ @media(max-width:650px){article{font-size:18px}h2{font-size:26px}.plans{grid-template-columns:1fr}.tool,.cta,.brief{padding-inline:17px}table,tbody,tr,td{display:block}thead{display:none}tr{border-top:2px solid #246454;margin-bottom:16px}td:first-child,td:nth-child(2),td{width:100%;padding:10px 8px}td:before{display:block;content:attr(data-heading);font-weight:650;font-size:12px;color:#32605a;margin-bottom:4px}}
+ </style></head>
+<body><main><article><header class="eyebrow">Wallet operations &nbsp; / &nbsp; <time datetime="2026-12-25">25 Dec 2026</time> &nbsp; / &nbsp; Wayne</header>
+<h1>Crypto Card Issuing API 2026–2027 — Bulk vs Direct Shipping</h1>
+<p>A wallet has 8,000 active virtual cardholders. In the first month, 240 ask for a physical card. One supplier offers to send a box to the wallet’s warehouse. Another offers to put an envelope in each customer’s mailbox. Both quotes say “delivery included.”</p>
+<p>The warehouse quote leaves 240 deliveries on your team’s desk. <strong>Compare the cost of getting a card into a customer’s hands.</strong> Count the people who actually request plastic, then price every step from the printer to their door.</p>
+<p>MoonPay’s December 21 announcement of a stablecoin card program outlined plans for both virtual and physical Visa cards. For a wallet adding that choice to its app, the first product decision is when to ask for a shipping address. A request button after virtual issuance can give operations a real order count before anyone commits to a print run.</p>
+<p class="note"><em>I’m Wayne, on Tevau’s business development team. I used public provider documentation available on December 25, 2026. The costs below are fictional examples for comparing quotes.</em></p>
+<h2>What a bulk order buys you</h2>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>What the documentation confirms</th>
+<th>What to verify before you sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-heading="Provider">Tevau</td>
+<td data-heading="What the documentation confirms">Issue virtual cards on demand through the API. For physical cards, choose a bulk shipment to a designated address or a paid direct shipping service with separate courier charges.</td>
+<td data-heading="What to verify before you sign">Get both quotes for the same postal regions. Ask who handles an undeliverable envelope in each model.</td>
+</tr>
+<tr>
+<td data-heading="Provider">Reap</td>
+<td data-heading="What the documentation confirms">Its shipping guide permits up to 200 cards per shipment. The box destination can differ from the address printed on each mailer.</td>
+<td data-heading="What to verify before you sign">A 240-card hub order needs at least two shipments under that limit. Does each box incur a separate freight charge?</td>
+</tr>
+<tr>
+<td data-heading="Provider">Lithic</td>
+<td data-heading="What the documentation confirms">Supported programs can group cards under one bulk order token and lock the order for fulfillment.</td>
+<td data-heading="What to verify before you sign">Who decides when to close the batch? Where does a late order go?</td>
+</tr>
+</tbody>
+</table>
+<p>Tevau lets a wallet test virtual issuance without buying a batch of virtual cards. The <strong>$0 fixed monthly issuing platform fee</strong> keeps that line of the pilot budget at zero. Setup, usage, card production and optional fulfillment have their own terms. Ask for a separate price for each.</p>
+<p>Two other details matter while you wait for the first shipment. Tevau allows scenario testing during business verification, so engineers can test card status changes while operations checks courier routes. Its shared settlement pool also lets the wallet fund card purchases without mirroring every retail wallet deposit 1:1. Treasury still needs to fund settlement and meet applicable reserve requirements.</p>
+<p>For a side-by-side review of Tevau’s two delivery routes, send your destination mix and expected monthly requests to <a href="https://t.me/wayne5346">Telegram @wayne5346</a> or <a href="https://x.com/wayne_tevau">X @wayne_tevau</a>. Country totals are enough.</p>
+<h2>When does direct shipping cost less?</h2>
+<p>Suppose your warehouse can accept consolidated deliveries for a flat $300 per month within the quoted volume range. Picking, packing and local postage cost another $9 per card. The direct service costs $1,200 per month plus $6 per envelope. These are example inputs in US dollars. Neither quote represents a provider’s rates.</p>
+<p>Assume identical manufacturing costs, one card per customer and successful delivery on the first attempt. The monthly comparison looks like this.</p>
+<table>
+<thead>
+<tr>
+<th>Physical requests</th>
+<th style="text-align: right;">Via warehouse</th>
+<th style="text-align: right;">Direct to customer</th>
+<th>Lower monthly cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-heading="Physical requests">240</td>
+<td data-heading="Via warehouse" style="text-align: right;">$2,460</td>
+<td data-heading="Direct to customer" style="text-align: right;">$2,640</td>
+<td data-heading="Lower monthly cost">Warehouse by $180</td>
+</tr>
+<tr>
+<td data-heading="Physical requests">300</td>
+<td data-heading="Via warehouse" style="text-align: right;">$3,000</td>
+<td data-heading="Direct to customer" style="text-align: right;">$3,000</td>
+<td data-heading="Lower monthly cost">Equal</td>
+</tr>
+<tr>
+<td data-heading="Physical requests">600</td>
+<td data-heading="Via warehouse" style="text-align: right;">$5,700</td>
+<td data-heading="Direct to customer" style="text-align: right;">$4,800</td>
+<td data-heading="Lower monthly cost">Direct by $900</td>
+</tr>
+</tbody>
+</table>
+<p>Direct shipping costs $900 more up front each month and saves $3 per envelope. Divide $900 by $3 to get <strong>300 orders per month</strong>. For this wallet, that’s 3.75% of its 8,000 virtual cardholders requesting a physical card in a single month.</p>
+<p>The warehouse wins at 240 orders by just <strong>75 cents per card</strong>. If the warehouse quote omitted a minute of staff time per order at $45 an hour, the entire $180 advantage disappears. Ask the warehouse manager to walk through one envelope, including the time spent matching the right mailer to the right address.</p>
+<section class="tool" aria-labelledby="calc">
+<div class="cap">Fulfillment calculator <button type="button" id="reset">Reset example</button></div>
+<h2 id="calc">Compare your two quotes</h2>
+<p>Enter USD amounts for one month. Include labor in each per-card cost. The example assumes a flat monthly charge within your volume tier. Your figures stay in this browser.</p>
+<label>Physical orders per month<input type="number" value="240" min="1" max="10000000" step="1" id="orders" required></label>
+<div class="plans">
+<fieldset><legend>Warehouse</legend>
+<label>Monthly cost ($)<input type="number" value="300" min="0" step="0.01" max="10000000" required></label>
+<label>Cost per card ($)<input type="number" value="9" min="0" step="0.01" max="100000" required></label>
+<strong id="hub">$2,460.00</strong></fieldset>
+<fieldset><legend>Direct</legend>
+<label>Monthly cost ($)<input type="number" value="1200" min="0" step="0.01" max="10000000" required></label>
+<label>Cost per card ($)<input type="number" value="6" min="0" step="0.01" max="100000" required></label>
+<strong id="direct">$2,640.00</strong></fieldset>
+</div>
+<output aria-live="polite" id="answer"></output></section>
+<script>
+const fields=[...document.querySelectorAll('.tool input')], el=id=>document.getElementById(id)
+const usd=c=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(c/100)
+function recalc(){
+ if(fields.some(i=>!i.validity.valid)){
+  el('hub').textContent=el('direct').textContent='—'
+  el('answer').textContent='Enter a positive whole order count and nonnegative dollar amounts with up to two decimal places. Check each highlighted field.'
+  return
+ }
+ const [n,a,b,c,d]=fields.map((f,i)=>i?Math.round(f.valueAsNumber*100):f.valueAsNumber)
+ const h=a+n*b,t=c+n*d, point=(c-a)/(b-d)
+ el('hub').textContent=usd(h)
+ el('direct').textContent=usd(t)
+ let s=h===t?'Both routes cost the same this month.':(h<t?'Warehouse':'Direct')+' saves '+usd(Math.abs(h-t))+' this month.'
+ if(b===d && a===c)s+=' The two quotes match at every volume.'
+ else if(!Number.isFinite(point)||point<=0)s+=' No crossover at a positive order count.'
+ else if(Number.isInteger(point))s+=' Break-even at '+point.toLocaleString('en-US')+' orders.'
+ else s+=' The lower-cost route changes between '+Math.floor(point).toLocaleString('en-US')+' and '+Math.ceil(point).toLocaleString('en-US')+' orders.'
+ el('answer').textContent=s
+}
+fields.forEach(f=>f.addEventListener('input',recalc))
+el('reset').onclick=()=>{fields.forEach(f=>f.value=f.defaultValue);recalc()}
+recalc()
+</script>
+<h2>What happens when one card misses the box?</h2>
+<p>Use synthetic orders in a sandbox or a local simulation. Give three cards the same hub address and three different customer addresses. Ask the integrator to reject the middle card during production. Reap documents a partial acceptance response with HTTP 207. Other providers may report the outcome differently.</p>
+<ol>
+<li><strong>Check the packing list.</strong> The warehouse should expect two cards. Keep the rejected order visible to the support team with a reason and an owner.</li>
+<li><strong>Receive the box.</strong> Scan the two mailers at the hub. The customer should still see that local dispatch is pending. Keep the bulk tracking number off the customer’s delivery screen.</li>
+<li><strong>Send one envelope back.</strong> Simulate a failed delivery for one card. Verify the team can stop further dispatch, follow the issuer’s procedure for that card and record any replacement cost without affecting its neighbor.</li>
+</ol>
+<p>Ask finance to reconcile the courier invoice against that test. A report with three orders and two outgoing envelopes is perfectly plausible. A bill for three individual courier labels deserves a closer look.</p>
+<h2>Questions to ask before ordering physical cards</h2>
+<h3>Can we start with virtual cards only?</h3>
+<p>Tevau supports on-demand virtual issuance. Confirm the physical design, minimum print run and eligible delivery destinations separately before displaying an order button.</p>
+<h3>Does a supported shipping address mean the resident can get a card?</h3>
+<p>A courier can deliver to an address even when the issuing program cannot onboard that resident. Check applicant eligibility for the proposed BIN and confirm the delivery route as a separate step.</p>
+<h3>How should we budget for returns?</h3>
+<p>Ask who pays for return postage, replacement plastic and the second dispatch. If six returns each cost an extra $15, add $90 to that route’s monthly estimate. Compare both routes using the same definition of a completed delivery.</p>
+<h3>Can we use one price for every country?</h3>
+<p>Request separate courier rates by destination. Multiply each rate by the number of envelopes for that route, then add monthly service charges once. Recalculate if your mix shifts toward more expensive routes.</p>
+<p>The <a href="https://github.com/3457744390a-web/awesome-crypto-card-issuing-api">crypto card issuing API comparison on GitHub</a> covers funding models and onboarding options for the wider shortlist.</p>
+<p class="brief">For B2B wallets and exchanges with an existing product and development team, send your top delivery countries, monthly physical orders and preferred fulfillment route. Business and cardholder verification (KYB and KYC) apply. Please omit personal addresses and identity documents.</p>
+<p class="cta"><strong>Wayne · Tevau Business Development</strong>
+Find me on <a href="https://x.com/wayne_tevau">X @wayne_tevau</a> or message me directly on <a href="https://t.me/wayne5346">Telegram @wayne5346</a> for sandbox access, a regional BIN list and a direct institutional quote.</p></article></main></body></html>
