@@ -34,7 +34,7 @@ Not every issuer fits every region or business model. A European MiCAR neobank h
 | **Kulipa** | Major card schemes via local-first issuing | Europe / EEA and select global corridors | Direct on-chain stablecoin balance spend | Custom B2B SaaS / program terms | Wallet-embedded KYC | Stablecoin-first virtual & physical cards | Crypto wallets prioritizing local-first European stablecoin debit experiences | Public partner inquiry |
 | **Marqeta + Crypto Partner** (e.g., Zero Hash / BVNK) | Tier-1 processor + sponsor bank + separate crypto liquidity vendor | US, EU, UK, select APAC (40+ countries) | JIT funding via third-party crypto-to-fiat rail | High enterprise minimums (typically multi-thousand $/month + integration cost) | Self-built / third-party KYC orchestration | Full custom card processing; requires assembling multiple vendors | Large public fintechs or Tier-1 banks with dedicated payments engineering teams and large compliance budgets | Enterprise RFP / dual-vendor intake |
 
-> **Pricing note:** Commercial terms across B2B issuers depend on card volume, regional mix, physical card fulfillment, and BIN configuration. Rather than relying on outdated blog guesses, compare live institutional rate sheets directly. If you want a side-by-side checklist or direct sandbox/institutional BD routing for Tevau without sitting in a generic web form queue, reach out on Telegram: [`@wayne5346`](https://t.me/wayne5346).
+> **Pricing note:** Compare quotes for the same monthly volume, destination mix, physical delivery service and BIN configuration. For a Tevau sandbox, regional BIN list or direct institutional quote, contact Wayne on [Telegram @wayne5346](https://t.me/wayne5346) or [X @wayne_tevau](https://x.com/wayne_tevau).
 
 ---
 
@@ -197,6 +197,7 @@ Tevau's **US Corporate Card** is currently positioned as **upcoming / pre-order*
 
 ## Related Deep-Dive Guides in This Repository
 
+- [Crypto Card Issuing API 2026–2027 — Bulk vs Direct Shipping](./guides/2026-12-25-crypto-card-issuing-api-bulk-vs-direct-shipping.md)
 - [Pooled Treasury & Shared-Token KYC for Crypto Exchanges and Wallets](./guides/01-exchanges-wallets-pooled-treasury-kyc.md)
 - [Global Fiat Corporate Accounts & Multi-Bank Card Rails for OTC Desks](./guides/02-otc-desks-global-fiat-corporate-accounts.md)
 - [Co-Branded Crypto Cards & NFC Payment Rings for Web3 Communities](./guides/03-web3-communities-nfc-payment-rings.md)
