@@ -203,6 +203,7 @@ Tevau's **US Corporate Card** is currently positioned as **upcoming / pre-order*
 
 ## Related Deep-Dive Guides in This Repository
 
+- [Wallester Alternatives for Web3 & Crypto Card Programs Outside the EEA (2026–2027)](./guides/2026-12-27-wallester-alternatives-non-eea-crypto-card-api.md)
 - [Rain & Reap Alternatives (2026–2027): White-Label Crypto Card APIs for Consumer Wallets & Exchanges](./guides/2026-12-26-rain-reap-alternatives-crypto-card-issuing-api.md)
 - [Crypto Card Issuing API 2026–2027 — Bulk vs Direct Shipping](./guides/2026-12-25-crypto-card-issuing-api-bulk-vs-direct-shipping.md)
 - [Pooled Treasury & Shared-Token KYC for Crypto Exchanges and Wallets](./guides/01-exchanges-wallets-pooled-treasury-kyc.md)
