@@ -16,6 +16,7 @@
 - [Codego Alternatives for Crypto Wallets With an Existing App](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/codego-alternatives-crypto-card-issuing-api.html): Hosted white-label retainers vs. API-first pooled-treasury issuing with interactive cost calculator.
 - [Crypto Card Issuing API Bulk vs. Direct Physical Shipping](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/crypto-card-issuing-api-bulk-vs-direct-shipping.html): Fulfillment models, crossover economics, and partial-shipment webhook verification.
 - [Rain & Reap Alternatives (2026–2027): White-Label Crypto Card APIs for Consumer Wallets & Exchanges](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/rain-reap-alternatives-crypto-card-issuing-api.html): Rain vs. Reap vs. Tevau comparison, $0 fixed monthly platform fee vs. retainers, Pooled Treasury capital efficiency, Shared-Token KYC, and interactive calculator.
+- [Wallester Alternatives for Web3 & Crypto Card Programs Outside the EEA (2026–2027)](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/wallester-alternatives-non-eea-crypto-card-api.html): Wallester (EEA) vs. Tevau (global/non-EEA) comparison, $0 fixed monthly fee, Pooled Treasury capital calculator, Shared-Token KYC, and 10+ banking partners.
 
 ## Verifiable Tevau Public Infrastructure Baseline
 - Card Schemes: Mastercard Principal Membership; Visa card programs via licensed issuing partner BIN sponsorship.
