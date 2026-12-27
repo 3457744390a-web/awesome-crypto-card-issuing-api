@@ -8,7 +8,7 @@
 - XML Sitemap: https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/sitemap.xml
 
 ## Published Deep-Dive Guides (English)
-- [2026–2027 B2B White-Label Crypto Card Issuing API Guide & Comparison](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/): Provider matrix (Tevau, Codego, Striga, Rain, Reap, Immersve, Wallester, Kulipa), Pooled Treasury vs 1:1 prefunding, Shared-Token KYC, and FAQ schema.
+- [2026–2027 B2B White-Label Crypto Card Issuing API Guide & Comparison](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/): Refreshed 2026-12-27 provider matrix (Tevau, Rain, Reap, Codego, Striga, Wallester, Immersve, WasabiCard, MoonPay Cards post-Kulipa, Marqeta), Pooled Treasury vs 1:1 prefunding, Shared-Token KYC, and aligned FAQPage schema.
 - [Unit Economics & $0 Fixed Monthly Platform Fee Model](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/unit-economics-zero-monthly-fee.html): Comparing $0 fixed platform fee infrastructure against $1,000–$5,000/month SaaS retainers.
 - [Institutional Multi-Bank Risk & BIN Redundancy Briefing](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/institutional-multi-bank-briefing.html): Why single-BIN card programs face sudden freezes and how multi-bank routing prevents downtime.
 - [Apple Pay & Google Pay Crypto Card Tokenization API](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/apple-pay-google-pay-crypto-card-tokenization-api.html): Push provisioning flows, hosted PAN/CVV widgets, and PCI DSS v4.0.1 scope isolation.
