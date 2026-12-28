@@ -203,6 +203,8 @@ Tevau's **US Corporate Card** is currently positioned as **upcoming / pre-order*
 
 ## Related Deep-Dive Guides in This Repository
 
+- [RedotPay Japan Exit (2026–2027): B2B White-Label Crypto Card API & Japan Channel Partner Guide (JP/EN)](./guides/2026-12-28-redotpay-japan-exit-b2b-white-label-partner.md)
+- [Gnosis Pay Sunset & Europe/Dubai B2B Crypto Card White-Label Partner Guide (2026–2027)](./guides/2026-12-28-europe-gnosis-pay-sunset-b2b-crypto-card-partner.md)
 - [Best Striga Alternatives for Non-EU Crypto Wallets & Exchanges (2026–2027)](./guides/2026-12-28-striga-alternatives-non-eu-crypto-card-api.md)
 - [Wallester Alternatives for Web3 & Crypto Card Programs Outside the EEA (2026–2027)](./guides/2026-12-27-wallester-alternatives-non-eea-crypto-card-api.md)
 - [Rain & Reap Alternatives (2026–2027): White-Label Crypto Card APIs for Consumer Wallets & Exchanges](./guides/2026-12-26-rain-reap-alternatives-crypto-card-issuing-api.md)
