@@ -203,6 +203,7 @@ Tevau's **US Corporate Card** is currently positioned as **upcoming / pre-order*
 
 ## Related Deep-Dive Guides in This Repository
 
+- [MoonPay Cards & Post-Kulipa/Monavate Migration Alternatives for Wallets & Fintechs (2026–2027)](./guides/2026-12-29-moonpay-cards-kulipa-alternatives-crypto-card-api.md)
 - [RedotPay Japan Exit (2026–2027): B2B White-Label Crypto Card API & Japan Channel Partner Guide (JP/EN)](./guides/2026-12-28-redotpay-japan-exit-b2b-white-label-partner.md)
 - [Gnosis Pay Sunset & Europe/Dubai B2B Crypto Card White-Label Partner Guide (2026–2027)](./guides/2026-12-28-europe-gnosis-pay-sunset-b2b-crypto-card-partner.md)
 - [Best Striga Alternatives for Non-EU Crypto Wallets & Exchanges (2026–2027)](./guides/2026-12-28-striga-alternatives-non-eu-crypto-card-api.md)
