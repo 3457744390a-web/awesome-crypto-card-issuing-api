@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -71,6 +71,12 @@
   <url>
     <loc>https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/moonpay-cards-kulipa-alternatives-crypto-card-api.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/local-bin-vs-cross-border-crypto-card-api.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
