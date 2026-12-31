@@ -10,8 +10,6 @@ A virtual crypto card that cannot be added to **Apple Pay or Google Pay** loses 
 
 For CTOs and product managers building a white-label crypto Visa or Mastercard program, mobile wallet tokenization is where card-scheme rules, **PCI DSS v4.0.1** boundaries, and BIN selection collide. Here is how push provisioning works in 2026–2027 and what to check before signing an issuer API contract.
 
----
-
 ## 1. Manual Provisioning vs. In-App Push Provisioning
 
 Most B2B crypto card programs support two ways to load a virtual card into a phone wallet:
@@ -23,8 +21,6 @@ Most B2B crypto card programs support two ways to load a virtual card into a pho
 
 Confirm upfront whether your issuer's target BINs are already enabled for **Apple Pay and Google Pay** across your priority regions—some budget single-bank resellers advertise "virtual cards" on BINs that Apple Pay declines on entry.
 
----
-
 ## 2. Keeping Raw Card Data Outside Your PCI DSS v4.0.1 Boundary
 
 Passing raw PANs and CVV strings through your own application servers drags your backend into expensive **PCI DSS v4.0.1** audits.
@@ -34,15 +30,11 @@ Clean white-label architectures keep sensitive cardholder data isolated inside t
 * **Encrypted Push Payloads:** For push provisioning, your backend passes an opaque `card_id` and device certificate nonce to the issuer's API; the issuer returns an encrypted activation payload signed for Apple Pay or Google Pay.
 * **Institutional Treasury Custody:** On the crypto funding side, pairing card tokenization with **Fireblocks MPC** custody and a **Pooled Treasury (shared funding pool)** eliminates single-private-key risk and 1:1 retail balance lockups.
 
----
-
 ## 3. Pairing Shared-Token KYC with Instant Tap-to-Pay
 
 Even the cleanest Apple Pay integration fails if verified users hit a double-KYC wall first.
 
 When an exchange or wallet already verifies users via **Sumsub, Jumio, or Shufti**, **Shared-Token KYC** lets your backend forward a reusable verification token to the card issuer API. The user skips re-uploading passports, gets an active virtual card in seconds, and adds it straight to Apple Pay or Google Pay in one continuous flow.
-
----
 
 ## 4. Comparing 2026–2027 B2B Crypto Card Issuers on Mobile Wallet Readiness
 
@@ -57,8 +49,6 @@ When an exchange or wallet already verifies users via **Sumsub, Jumio, or Shufti
 
 ### Production & Compliance Snapshot (Tevau)
 For engineering and legal teams completing vendor security reviews: **Tevau** reports **$2.5B+ cumulative transaction volume**, **1M+ users**, **200+ countries and regions**, and **60+ B2B partners** (publicly disclosed partners include **CoinMarketCap, ChainUp, LBank, HTX, and Kanga**). **Tevau Technology Canada Limited** holds Canada **FINTRAC MSB (`C10001508`)** and **Bank of Canada PSP (`RPS0015766`)** registrations *(MSB and PSP registrations, not a commercial banking license)*.
-
----
 
 ## Frequently Asked Questions (FAQ)
 

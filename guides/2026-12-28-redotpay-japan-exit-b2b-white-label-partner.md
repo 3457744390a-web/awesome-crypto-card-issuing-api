@@ -1,8 +1,6 @@
 # RedotPay Japan Exit (2026–2027): B2B White-Label Crypto Card API & Japan Channel Partner Guide
 
-> **Direct Answer:** Following RedotPay's suspension of new Japan resident registrations and local app distribution, Japanese exchanges, Web3 wallets, crypto communities, and fintech operators need an institutional B2B white-label Visa/Mastercard issuing rail rather than retail consumer workarounds. Tevau provides API-first issuing with a $0 fixed monthly platform fee, Pooled Treasury, Shared-Token KYC, JPY ZENGIN corporate rails, and a B2B referral partner program paying $5,000–$12,500+ per closed enterprise deal.
-
----
+Following RedotPay's suspension of new Japan resident registrations and local app distribution, Japanese exchanges, Web3 wallets, crypto communities, and fintech operators need an institutional B2B white-label Visa/Mastercard issuing rail rather than retail consumer workarounds. Tevau provides API-first issuing with a $0 fixed monthly platform fee, Pooled Treasury, Shared-Token KYC, JPY ZENGIN corporate rails, and a B2B referral partner program paying $5,000–$12,500+ per closed enterprise deal.
 
 ## 日本語サマリー（RedotPay 日本新規停止後の B2B 代替・紹介パートナープログラム）
 
@@ -14,8 +12,6 @@ RedotPay の日本居住者向け新規登録・アプリ配信停止を受け�
 - **B2B 紹介パートナー報酬（KOL・メディア・代理店向け）**：B2B 案件（取引所・ウォレット・コミュニティ・決済事業者）をご紹介いただき成約した場合、**1 案件あたり \$5,000〜\$12,500+ USD（最大 50% 以上相当の成果報酬）** をお支払いします。
 
 > **ダイレクト窓口（日本語・英語対応）**：Telegram [`@wayne5346`](https://t.me/wayne5346) または X [`@wayne_tevau`](https://x.com/wayne_tevau) まで「対象地域 + 月間想定ボリューム（またはご紹介予定の B2B 案件概要）」をお送りください。日本語の条件資料（2 ページ）と地域別 BIN 対応表を直接お送りします。
-
----
 
 ## Why Consumer Workarounds Fail Japan B2B Platforms After RedotPay's Exit
 
@@ -31,8 +27,6 @@ When a retail crypto card app restricts a jurisdiction, individual affiliates mi
 | **Japan / APAC Fiat Extensions** | Consumer spend only | EUR/USD only | **Global Fiat Corporate Accounts** incl. **JPY ZENGIN**, USD, EUR, HKD, SGD |
 | **Channel Partner Referral Upside** | Small retail CPA | Rare / low rev-share | **$5,000–$12,500+ USD** per closed B2B referral (up to 50%+ commission structure) |
 
----
-
 ## Japan & APAC Channel Partner Program (For Crypto Card KOLs, Media & Agencies)
 
 If you already cover crypto cards in Japan or APAC (X, YouTube, review blogs, or exchange affiliate networks), introducing B2B white-label prospects creates a non-competing high-ticket revenue line:
@@ -40,8 +34,6 @@ If you already cover crypto cards in Japan or APAC (X, YouTube, review blogs, or
 1. **Zero Conflict With Retail Referrals:** Keep promoting your existing retail consumer cards. Tevau focuses strictly on B2B issuing for exchanges, wallets, Web3 communities, Prop Firms, and payment platforms.
 2. **High-Ticket Payouts:** Closed B2B white-label deals pay **$5,000 to $12,500+ USD per deal** (up to 50%+ channel share structure depending on program package and commercial structure).
 3. **Verifiable Infrastructure:** 60+ B2B partners (including CoinMarketCap, ChainUp, LBank, HTX, and Kanga), $2.5B+ cumulative volume, 1M+ users, 200+ countries/regions, PCI DSS v4.0.1 certification, Fireblocks MPC custody, and Tevau Technology Canada Limited Canada FINTRAC MSB (`C10001508`) & Bank of Canada PSP (`RPS0015766`) registrations (MSB/PSP registrations, not a commercial banking license). *US Corporate Card is upcoming / pre-order only.*
-
----
 
 ## Direct Institutional & Channel Partner Desk
 

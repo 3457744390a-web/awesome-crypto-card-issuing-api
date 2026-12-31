@@ -13,8 +13,6 @@ Until recently, launching a branded card or payment wearable was out of reach fo
 
 In 2026–2027, modern B2B card infrastructure removes that fixed monthly barrier and bundles virtual cards, physical cards, and custom NFC rings into one turnkey program.
 
----
-
 ## 1. Why Communities Are Pairing Virtual Cards with NFC Payment Rings
 
 Virtual cards inside **Apple Pay and Google Pay** give your community instant utility the same day they sign up. Hardware creates status and organic social sharing.
@@ -25,8 +23,6 @@ Here is why **NFC payment rings** have become a standout VIP asset for exchanges
 * **Accessible unit economics for drops & VIP tiers:** Through **Tevau**, NFC payment rings are priced at **$150 per unit**, and **custom branding fees are waived starting at 500+ units MOQ**.
 * **Instant differentiation at conferences:** Handing a co-branded NFC payment ring to top liquidity providers, ambassadors, or Token2049/ETHGlobal VIPs generates far more organic chatter than another plastic swag bag.
 
----
-
 ## 2. Launching Without Getting Crushed by Fixed Monthly Fees
 
 Most Web3 communities grow in waves around token launches, ecosystem incentives, or major conferences. A **$1,000–$5,000/month fixed platform SaaS fee** punishes seasonal or community-led programs before spend volume matures.
@@ -35,8 +31,6 @@ Look for three commercial terms before committing your community treasury:
 1. **$0 fixed platform monthly fee:** Tevau charges **$0/month in fixed platform rent**, keeping ongoing commercial terms tied to institutional program setup and live usage.
 2. **Flexible KYC options:** If your ecosystem already verifies users via **Sumsub, Jumio, or Shufti**, use **Shared-Token KYC** so members do not abandon onboarding at a second ID upload screen.
 3. **Pooled Treasury option:** For communities running custodial loyalty rewards or treasury-backed perks, a **Pooled Treasury (shared funding pool)** avoids locking up 1:1 idle cash across dormant member cards.
-
----
 
 ## 3. Infrastructure Stability Matters for Your Brand Reputation
 
@@ -49,15 +43,11 @@ Verify hard operational scale before attaching your brand:
 * **Security & Compliance Registrations:** **PCI DSS v4.0.1**, **Fireblocks MPC**, and registrations under **Tevau Technology Canada Limited**—Canada **FINTRAC MSB (C10001508)** and **Bank of Canada PSP (RPS0015766)** *(MSB and PSP registrations, not a commercial banking license)*.
 * **Adjacent Options:** Communities expanding into corporate treasury operations can also add **Global Fiat Corporate Accounts (USD/EUR/HKD/SGD/JPY local rails)**; note that Tevau's **US Corporate Card** is currently **upcoming / pre-order** only.
 
----
-
 ## 4. Quick Launch Playbook for Web3 Teams
 
 1. **Tier 1 (Mass Community):** Instant co-branded **virtual card** with Apple Pay & Google Pay (zero shipping cost, global reach across 200+ countries/regions).
 2. **Tier 2 (Active Holders / Stakers):** Co-branded **physical card** shipped to verified active members.
 3. **Tier 3 (Whales / Ambassadors / Core Contributors):** Custom-branded **NFC Payment Ring** ($150/unit; custom branding fee waived at 500+ MOQ).
-
----
 
 ## Scoping a Co-Branded Card or 500+ Custom NFC Ring Drop?
 

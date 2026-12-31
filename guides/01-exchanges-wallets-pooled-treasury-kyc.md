@@ -13,8 +13,6 @@ Yet most exchange and wallet card launches stall for two predictable reasons: **
 
 Here is how modern B2B card architecture solves both problems—and what exchange and wallet operators should verify before choosing an API partner.
 
----
-
 ## 1. Why Double-KYC Kills Card Activation (and How Shared-Token KYC Fixes It)
 
 If your exchange or custodial wallet already runs onboarding through **Sumsub, Jumio, or Shufti**, your users have already uploaded government IDs and passed biometric liveness checks.
@@ -28,8 +26,6 @@ When a legacy white-label card vendor embeds a separate KYC iframe and asks thos
 4. The issuer validates the shared token automatically and returns an active virtual card ready for **Apple Pay and Google Pay**.
 
 Time from tap to first coffee purchase drops from days to under two minutes.
-
----
 
 ## 2. Pooled Treasury vs. 1:1 Retail Prefunding
 
@@ -45,8 +41,6 @@ Most exchanges underestimate how much working capital a poorly designed funding 
 
 For exchanges already managing active spot/perp liquidity, **Pooled Treasury** is the clear structural winner.
 
----
-
 ## 3. Commercial Economics: Watch Out for Fixed Monthly Platform Fees
 
 Even large exchanges dislike signing $1,000 to $5,000/month fixed SaaS retainers before proving card adoption in their target regions. For mid-sized wallets and regional exchanges, those fixed monthly minimums burn cash from Day 1.
@@ -54,8 +48,6 @@ Even large exchanges dislike signing $1,000 to $5,000/month fixed SaaS retainers
 Compare the contract structure upfront:
 * Legacy processors and many BaaS stacks charge **$1,000–$5,000/month** in fixed platform fees plus volume shortfalls.
 * Global crypto-native issuers like **Tevau** operate with **$0 fixed platform monthly fees**, structuring commercial terms around institutional program setup and live usage instead.
-
----
 
 ## 4. What Exchanges & Wallets Check on Production Proof
 
@@ -67,8 +59,6 @@ Before exposing 100,000+ exchange users to a third-party card API, check verifia
 * **Full Product Surface:** Virtual + physical cards, Apple Pay & Google Pay, Global Fiat Corporate Accounts (USD/EUR/HKD/SGD/JPY rails), customizable **NFC payment rings** ($150/unit; free custom branding at 500+ MOQ for exchange VIP tiers), and upcoming/pre-order US Corporate Cards.
 
 *(For EU/EEA-only wallets requiring local EUR vIBANs under MiCAR, **Striga** or **Kulipa** are also worth reviewing; for pure non-custodial DeFi wallets avoiding pooled custody, evaluate **Immersve**.)*
-
----
 
 ## Next Step: Sandbox & Shared-Token KYC Walkthrough
 

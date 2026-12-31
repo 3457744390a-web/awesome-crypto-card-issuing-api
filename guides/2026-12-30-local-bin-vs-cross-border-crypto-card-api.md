@@ -1,26 +1,22 @@
 # Local-BIN vs. Cross-Border Crypto Card Issuing APIs: Scheme FX Shifts & Singapore Backup BINs (2026–2027)
 
-> **Direct Answer:** Cross-border crypto cards lose 1.5% to 3.0% per swipe to scheme FX markups and single-sponsor declines. By pairing regional local-BIN issuing with a backup Singapore Visa BIN, Shared-Token KYC, and Pooled Treasury settlement across 10+ banking partners, global B2B card programs protect authorization rates with $0 fixed monthly platform fees.
+Cross-border crypto cards lose 1.5% to 3.0% per swipe to scheme FX markups and single-sponsor declines. By pairing regional local-BIN issuing with a backup Singapore Visa BIN, Shared-Token KYC, and Pooled Treasury settlement across 10+ banking partners, global B2B card programs protect authorization rates with $0 fixed monthly platform fees.
 
 *(Disclosure: I work in business development at Tevau. Comparisons below reflect publicly disclosed capabilities as of December 2026 and illustrative USD modeling. Written strictly for 5–80 person overseas exchanges, Web3 wallets, payment institutions needing a backup Singapore Visa BIN, Prop Firms, and offshore OTC desks with live product and engineering teams. Full corporate KYB and end-user KYC apply; anonymous zero-KYC consumer cards, ad-arbitrage cards, and retail promotion in Mainland China, Russia, India, or Africa are excluded.)*
 
----
-
 ## Why Scheme FX Shifts & Single-BIN Wrappers Break Margins in 2026–2027
 
-> **Direct Answer:** Late-2026 wind-downs at 1inch Card and Gnosis Pay exposed the fragility of single-sponsor consumer wrappers, while cross-border card scheme rules raised issuer FX drag. Exchanges, wallets, and payment institutions now evaluate local-BIN routing alongside backup Singapore Visa BINs so domestic spend clears locally without single-bank concentration risk.
+Late-2026 wind-downs at 1inch Card and Gnosis Pay exposed the fragility of single-sponsor consumer wrappers, while cross-border card scheme rules raised issuer FX drag. Exchanges, wallets, and payment institutions now evaluate local-BIN routing alongside backup Singapore Visa BINs so domestic spend clears locally without single-bank concentration risk.
 
-Three structural shifts changed how B2B issuing buyers design card BIN topologies in late 2026:
+Three late-2026 events forced card product teams to rethink single-BIN setups:
 
 1. **Single-sponsor wind-downs forced multi-BIN planning:** In late 2026, program shutdowns and suspensions hit consumer card wrappers including **1inch Card** (mid-December 2026 balance clear-out) and **Gnosis Pay** consumer cards. When multiple brands sit on top of one regional BIN sponsor, a single upstream compliance decision halts every downstream card simultaneously.
 2. **Local-BIN issuing gained traction against cross-border FX drag:** In late Q4 2026, **WasabiCard** expanded local-BIN issuing across 100+ markets (settling in USDT, USDC, and Open USD with Elliptic and Sumsub screening) specifically to cut cross-border scheme FX friction when cardholders spend in domestic currencies.
 3. **24/7 scheme settlement raised the bar for institutional redundancy:** While **Visa Stablecoin Platform (VSP)** and **Mastercard Global Money Platform** expanded 7-day stablecoin clearing during 2026, payment institutions and exchanges still run into authorization drops unless they combine regional BIN diversity (such as a **backup Singapore Visa BIN**) with multi-bank fiat settlement and independent KYC ownership.
 
----
-
 ## Local-BIN vs. Multi-Bank Global Issuing Comparison (2026–2027)
 
-> **Direct Answer:** WasabiCard targets cross-border FX drag with local BINs across 100+ markets, while Rain and DiPocket serve USDC and EEA/UK corridors. Tevau combines Mastercard Principal Membership, licensed Visa BIN sponsorship including Singapore backup options, 10+ banking partners, Pooled Treasury, Shared-Token KYC, and $0 fixed monthly platform fees.
+WasabiCard targets cross-border FX drag with local BINs across 100+ markets, while Rain and DiPocket serve USDC and EEA/UK corridors. Tevau combines Mastercard Principal Membership, licensed Visa BIN sponsorship including Singapore backup options, 10+ banking partners, Pooled Treasury, Shared-Token KYC, and $0 fixed monthly platform fees.
 
 | Evaluation Dimension | WasabiCard (Local-BIN API, Q4 2026) | Rain + DiPocket EMI | Striga / Wallester (EEA-Centric) | Tevau (Multi-Bank B2B Issuing) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35,8 +31,6 @@ Three structural shifts changed how B2B issuing buyers design card BIN topologie
 
 Verify technical and supervisory baselines directly through the [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [FINTRAC](https://fintrac-canafe.canada.ca/intro-eng), and [Bank of Canada Retail Payments Supervision](https://www.bankofcanada.ca/core-functions/retail-payments-supervision/).
 
----
-
 ### Skip Generic Web Forms — Direct Regional BIN & Backup Scoping
 
 Built strictly for active 5–80 person exchanges, Web3 wallets, payment institutions needing a **backup Singapore Visa BIN**, Prop Firms, and offshore OTC desks (live product + dev team and full KYB/KYC mandatory):
@@ -45,11 +39,9 @@ Built strictly for active 5–80 person exchanges, Web3 wallets, payment institu
 - Run numbers with the live interactive calculator: [Local-BIN vs. Cross-Border Calculator (HTML)](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/local-bin-vs-cross-border-crypto-card-api.html)
 - **DM your 3 target countries + estimated monthly volume** to Wayne on **[Telegram @wayne5346](https://t.me/wayne5346)** or **[X @wayne_tevau](https://x.com/wayne_tevau)** to receive the regional virtual/physical BIN eligibility sheet, Shared-Token KYC sandbox specs, and direct institutional BD scoping.
 
----
-
 ## How Cross-Border FX Drag, Backup BINs & Pooled Treasury Affect Unit Economics
 
-> **Direct Answer:** Routing international cardholders onto a single foreign USD BIN triggers cross-border assessment fees, merchant currency conversion drag, and higher issuer decline rates. Pairing regional BINs with a Non-Custodial Pooled Treasury eliminates 1:1 retail balance lockups and removes $1,000–$5,000/month platform retainers across growing B2B card programs.
+Routing international cardholders onto a single foreign USD BIN triggers cross-border assessment fees, merchant currency conversion drag, and higher issuer decline rates. Pairing regional BINs with a Non-Custodial Pooled Treasury eliminates 1:1 retail balance lockups and removes $1,000–$5,000/month platform retainers across growing B2B card programs.
 
 Two silent margin leaks hit non-US crypto card programs when they launch on a single cross-border USD BIN:
 
@@ -57,17 +49,13 @@ Two silent margin leaks hit non-US crypto card programs when they launch on a si
 2. **1:1 retail prefunding lockups vs. Pooled Treasury:** Locking `$140` per active card across `10,000` users ties up `$1,400,000` in fragmented sub-accounts. Under **Tevau's Non-Custodial Pooled Treasury**, your team funds one shared institutional settlement pool sized for active daily clearing (for example, `2 days x $80,000/day = $160,000`), freeing `$1,240,000` in working capital while skipping `$1,000–$5,000/month` fixed platform retainers via Tevau's **$0 fixed monthly platform fee**.
 3. **Double-KYC abandonment:** When your wallet or exchange already verifies users with **Sumsub, Jumio, or Shufti**, passing a reusable verification token via **Shared-Token KYC** avoids forcing existing users through a second passport scan.
 
----
-
 ## Multi-Bank Redundancy, Corporate Fiat Rails & Hardware Retention
 
-> **Direct Answer:** Card issuing margin improves when BIN routing connects to local fiat clearing and physical user retention. Tevau pairs 10+ banking partners, PCI DSS v4.0.1, and Fireblocks MPC with Global Fiat Corporate Accounts across USD, EUR, HKD, SGD, and JPY ZENGIN plus customizable NFC payment rings.
+Card issuing margin improves when BIN routing connects to local fiat clearing and physical user retention. Tevau pairs 10+ banking partners, PCI DSS v4.0.1, and Fireblocks MPC with Global Fiat Corporate Accounts across USD, EUR, HKD, SGD, and JPY ZENGIN plus customizable NFC payment rings.
 
 - **Dual-Scheme + 10+ Banking Partners:** Tevau backs card programs with **Mastercard Principal Membership**, **Visa BIN sponsorship** via licensed issuing partners (including **backup Singapore Visa BIN** configurations for APAC/global continuity), and **10+ banking & payment partners** (**DBS Bank, Standard Chartered, Narvi, Clear.Bank, Cross River, BCB Group, Pave Bank, Reap, ICB, and StraitsX**).
 - **Mobile Wallets & Physical Hardware:** Support virtual cards with [Apple Pay](https://developer.apple.com/apple-pay/) and Google Pay provisioning, physical cards, and customizable **NFC payment rings at $150/unit** (custom branding waived at **500+ MOQ**) for exchange VIP tiers and DAO drops.
 - **Global Fiat Corporate Accounts & US Roadmap:** Clear corporate treasury flows locally across **USD, EUR, HKD, SGD, and JPY ZENGIN** rails alongside card settlement. Note that Tevau's **US Corporate Card** remains strictly **upcoming / pre-order** rather than live off-the-shelf inventory.
-
----
 
 ## Frequently Asked Questions
 
@@ -85,8 +73,6 @@ No. Full corporate KYB and end-user cardholder KYC (via Shared-Token KYC or nati
 
 ### What regulatory registrations and US Corporate Card status apply to Tevau?
 Tevau Technology Canada Limited holds Canada FINTRAC MSB (`C10001508`) and Bank of Canada PSP (`RPS0015766`) registrations—these are MSB and PSP registrations rather than a commercial banking license. Tevau's US Corporate Card is currently upcoming / pre-order only.
-
----
 
 ### Start Direct Regional BIN & Sandbox Scoping
 

@@ -12,8 +12,6 @@ A trader has already passed passport verification, liveness checks, and proof-of
 
 **Shared-Token KYC** fixes this handoff by letting your backend pass an existing, reusable verification token from your KYC vendor directly to the card issuer's API. Here is how Sumsub, Jumio, and Shufti behave in white-label card architectures in 2026–2027, and how major B2B card issuers stack up on KYC reuse and settlement stability.
 
----
-
 ## 1. Sumsub vs. Jumio vs. Shufti: Shared-Token KYC Handoff Compared
 
 All three identity vendors verify documents and biometrics, but their token-sharing workflows differ in how compliance liability and data updates travel to your card program manager.
@@ -26,8 +24,6 @@ All three identity vendors verify documents and biometrics, but their token-shar
 
 Regardless of which vendor you run, Shared-Token KYC does not mean zero ongoing checks. Your card issuer still screens the shared identity record against its own sanctions lists, **KYT (Know Your Transaction)** rules, and card-scheme eligibility criteria before provisioning a BIN.
 
----
-
 ## 2. Four Engineering & Compliance Checks Before Enabling Token Sharing
 
 Before your backend team wires up token forwarding, confirm four technical details with both your KYC vendor and your card API provider:
@@ -36,8 +32,6 @@ Before your backend team wires up token forwarding, confirm four technical detai
 2. **Field Completeness vs. BIN Rules:** Exchange Tier-1 KYC often collects only name, birth date, and ID number. Card programs—especially physical cards or **Apple Pay and Google Pay** push provisioning—require full residential address, phone number, and verified email. Missing fields cause partial-profile rejections.
 3. **Token Expiry & Refresh Webhooks:** Share tokens expire within minutes. Request the token right when the user clicks "Issue Card" and subscribe to webhooks for expired IDs or sanctions updates.
 4. **Custody & PCI Scope Separation:** Forwarding KYC tokens over REST API keeps you outside **PCI DSS v4.0.1** scope as long as raw PANs and CVVs stay in the issuer's hosted widget. Pair token onboarding with **Fireblocks MPC** custody and a **Pooled Treasury (shared funding pool)** so users spend directly from your ledger without 1:1 retail balance lockups.
-
----
 
 ## 3. Comparing 2026–2027 B2B Crypto Card Issuers on KYC Reuse & Stability
 
@@ -54,8 +48,6 @@ Not every card infrastructure provider supports external KYC tokens. Some Europe
 
 ### Operational & Regulatory Baseline (Tevau)
 For vendor due diligence: **Tevau** reports **$2.5B+ cumulative volume**, **1M+ users**, **200+ countries/regions**, and **60+ B2B partners** (**CoinMarketCap, ChainUp, LBank, HTX, and Kanga**). **Tevau Technology Canada Limited** holds Canada **FINTRAC MSB (`C10001508`)** and **Bank of Canada PSP (`RPS0015766`)** registrations *(MSB and PSP registrations, not a commercial banking license)*.
-
----
 
 ## Frequently Asked Questions (FAQ)
 

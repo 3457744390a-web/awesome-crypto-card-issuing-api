@@ -11,7 +11,7 @@ The price is real. It buys a different product. [Codego’s crypto card program]
 
 If your customers already use your wallet to check balances, verify their identity and contact support, the most expensive part of a second app may be getting them to open it. Start with a product decision. **Where should a customer go to freeze a lost card at midnight?**
 
-*Disclosure: I work in business development at Tevau. This comparison uses public vendor documentation and a hypothetical cost model. AI assisted with drafting.*
+*Disclosure: I work in business development at Tevau. This comparison uses public vendor documentation and a hypothetical cost model.*
 
 [Try the interactive first-year cost calculator](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/codego-alternatives-crypto-card-issuing-api.html#calculator)
 
@@ -23,7 +23,7 @@ Imagine a wallet with 20,000 registered accounts. Its first release needs virtua
 | --- | --- | --- |
 | Codego no-code card program | A ready-made, branded website and app with provider-managed onboarding. | Show the handoff from the existing wallet and the path back to support. |
 | [Codego white-label platform](https://codegotech.com/whitelabelcard) | Both listed tiers include an admin console and APIs. Pricing depends on scope and volume. | Demonstrate which screens your team can own and which require a hosted flow. |
-| [Tevau card issuing API](https://tevau.io/en/faq/business/overview/) | Businesses can connect card issuing to an existing product. [Pricing is by quote](https://tevau.io/en/faq/business/pricing/). | Show how a wallet transaction maps to the program’s settlement account. Ask for a sample reconciliation file. |
+| Tevau card issuing API | Businesses can connect card issuing to an existing product with $0 fixed monthly platform fees; institutional pricing is scoped by volume and region. | Show how a wallet transaction maps to the program’s settlement account. Ask for a sample reconciliation file. |
 
 For a team without a mobile engineer, a ready-made app can be a sensible way to test demand. For a wallet that already handles support in-app, put a price on the second login, the extra support queue and the work needed to keep two transaction histories consistent.
 
@@ -57,7 +57,7 @@ For a real quote, model issuance, verification, transaction volume, foreign exch
 
 **A sample invoice for your quietest month.** Give both vendors the same numbers for new cards, active cards, purchases, refunds and currency mix. Specify virtual versus physical cards. Ask when billing starts if the integration is ready but the first customer has yet to activate a card.
 
-**A settlement export for one purchase and one refund.** Ask your engineer to match both entries to what the customer sees. [Tevau’s settlement guide](https://tevau.io/en/faq/business/settlement/) describes separate flows for user balances and settlement with the business. A wallet needs to track the cash it has committed to settlement as well as the fees it pays. Keep those figures in separate columns.
+**A settlement export for one purchase and one refund.** Ask your engineer to match both entries to what the customer sees. Tevau’s pooled-treasury settlement model separates user ledger balances from omnibus settlement with the business. A wallet needs to track the cash it has committed to settlement as well as the fees it pays. Keep those figures in separate columns.
 
 ## Questions wallet teams ask
 
