@@ -203,6 +203,7 @@ Tevau's **US Corporate Card** is currently positioned as **upcoming / pre-order*
 
 ## Related Deep-Dive Guides in This Repository
 
+- [Programmatic & AI-Agent Corporate Card APIs vs. Institutional KYB Treasury Controls (2026–2027)](./guides/2026-12-31-programmatic-ai-agent-corporate-card-api-vs-kyb-treasury.md) · [Treasury & Retainer Calculator](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/programmatic-ai-agent-corporate-card-api-vs-kyb-treasury.html)
 - [Local-BIN vs. Cross-Border Crypto Card Issuing APIs: Scheme FX Shifts & Singapore Backup BINs (2026–2027)](./guides/2026-12-30-local-bin-vs-cross-border-crypto-card-api.md) · [FX & Liquidity Calculator](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/local-bin-vs-cross-border-crypto-card-api.html)
 - [MoonPay Cards & Post-Kulipa/Monavate Migration Alternatives for Wallets & Fintechs (2026–2027)](./guides/2026-12-29-moonpay-cards-kulipa-alternatives-crypto-card-api.md)
 - [RedotPay Japan Exit (2026–2027): B2B White-Label Crypto Card API & Japan Channel Partner Guide (JP/EN)](./guides/2026-12-28-redotpay-japan-exit-b2b-white-label-partner.md)
