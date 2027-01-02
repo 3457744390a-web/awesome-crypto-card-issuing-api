@@ -185,6 +185,7 @@ Tevau's **US Corporate Card** is currently positioned as **upcoming / pre-order*
 
 ## Related Deep-Dive Guides in This Repository
 
+- [Singapore, HK, TW & KR Crypto Card API (2026–2027)](./guides/2027-01-02-apac-sg-hk-tw-kr-crypto-card-issuing-api.md) · [APAC Treasury Calculator](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/apac-sg-hk-tw-kr-crypto-card-issuing-api.html)
 - [Prop Firm Payout Card API (2026–2027): Instant Trader Cards](./guides/2027-01-01-prop-firm-payout-card-api.md) · [Payout Liquidity Calculator](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/prop-firm-payout-card-api.html)
 - [Programmatic & AI-Agent Corporate Card APIs vs. Institutional KYB Treasury Controls (2026–2027)](./guides/2026-12-31-programmatic-ai-agent-corporate-card-api-vs-kyb-treasury.md) · [Treasury & Retainer Calculator](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/programmatic-ai-agent-corporate-card-api-vs-kyb-treasury.html)
 - [Local-BIN vs. Cross-Border Crypto Card Issuing APIs: Scheme FX Shifts & Singapore Backup BINs (2026–2027)](./guides/2026-12-30-local-bin-vs-cross-border-crypto-card-api.md) · [FX & Liquidity Calculator](https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/local-bin-vs-cross-border-crypto-card-api.html)
