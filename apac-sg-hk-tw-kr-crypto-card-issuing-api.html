@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Singapore, HK, TW &amp; KR Crypto Card API (2026–2027)</title>
+  <meta name="description" content="White-label crypto card API for Singapore, Hong Kong, Taiwan &amp; Korea wallets (2026–2027): multi-bank BINs, HKD/SGD rails, Shared-Token KYC, $0 monthly fee." />
+  <meta name="author" content="Wayne" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/apac-sg-hk-tw-kr-crypto-card-issuing-api.html" />
+  <meta property="og:title" content="Singapore, HK, TW &amp; KR Crypto Card API (2026–2027)" />
+  <meta property="og:description" content="White-label crypto card API for Singapore, Hong Kong, Taiwan &amp; Korea wallets (2026–2027): multi-bank BINs, HKD/SGD rails, Shared-Token KYC, $0 monthly fee." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://3457744390a-web.github.io/awesome-crypto-card-issuing-api/apac-sg-hk-tw-kr-crypto-card-issuing-api.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why did Hong Kong and Singapore crypto card migrations accelerate in January 2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Two scheduled wind-downs hit the region back-to-back: Crypto.com set a December 31, 2026 spending cutoff and January 4, 2027 cancellation for its Hong Kong Visa Prepaid card, and Coin98 scheduled its DCS/DeCard-backed Fusion Card shutdown for January 27, 2027. Operators are shifting toward multi-bank issuing architectures to avoid single-sponsor disruptions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can SG, HK, TW, and KR wallets avoid double-KYC drop-off when adding cards?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use an issuing API that supports Shared-Token KYC. Once your exchange or wallet verifies a user via Sumsub, Jumio, or Shufti, your backend passes that verification token to the issuer after corporate KYB approval, letting users activate virtual cards immediately."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does Pooled Treasury work for multi-market East Asian card programs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Instead of pre-funding 1:1 cash reserves on every individual user card, your platform holds user crypto balances on its own ledger and funds one shared institutional settlement pool sized to rolling T+0/T+1 spend."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What fixed monthly fees and corporate settlement rails apply with Tevau?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tevau charges $0 in fixed monthly platform fees (scoping program setup and live usage per institutional agreement) and pairs card issuing across 10+ banking partners with Global Fiat Corporate Accounts covering HKD, SGD, USD, EUR, and JPY clearing rails."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #162e31; background: #fcfbf7; font-family: system-ui, -apple-system, sans-serif; }
+    nav, .head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    article { max-width: 820px; margin: 0 auto; padding: 48px 20px 72px; line-height: 1.63; font-family: Georgia, serif; font-size: 19px; }
+    h1, h2, h3, .eyebrow, .note, .capsule, table, .tool, .cta, .brief, footer { font-family: system-ui, -apple-system, sans-serif; }
+    h1, h2, h3 { letter-spacing: -0.025em; line-height: 1.18; text-wrap: balance; }
+    h1 { font-size: clamp(32px, 4.6vw, 48px); margin: 16px 0 22px; }
+    h2 { margin: 44px 0 16px; font-size: 28px; }
+    h3 { font-size: 20px; margin: 28px 0 8px; }
+    p { margin: 0 0 18px; }
+    a { color: #006854; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    a:hover { color: #a04726; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #006854; }
+    .capsule { background: #f2f7f4; border-left: 4px solid #006854; padding: 14px 18px; margin: 16px 0 24px; font-size: 15.5px; line-height: 1.55; color: #1c3a37; border-radius: 0 8px 8px 0; }
+    .note { padding: 14px 0; border-block: 1px solid #d9e0d8; font-size: 14px; color: #506266; margin-bottom: 24px; }
+    .table { overflow-x: auto; margin: 22px 0 28px; }
+    table { font-size: 15px; line-height: 1.5; border-collapse: collapse; width: 100%; min-width: 660px; }
+    td, th { padding: 12px 14px; border-bottom: 1px solid #ccd8d2; vertical-align: top; text-align: left; }
+    th { background: #143e3b; color: #ffffff; font-size: 14px; }
+    td:first-child { font-weight: 650; }
+    tr:nth-child(even) { background: #f1f4ef; }
+    code { background: #e8efeb; padding: 2px 6px; border-radius: 4px; font-size: 0.88em; }
+    pre { background: #143e3b; color: #eef5f1; padding: 16px 18px; border-radius: 8px; overflow-x: auto; font-size: 14px; line-height: 1.45; }
+    .tool { background: #e3f1e9; border-radius: 12px; padding: 26px; font-size: 16px; line-height: 1.5; margin: 32px 0; }
+    .cap { font-size: 12px; text-transform: uppercase; font-weight: 700; letter-spacing: 1px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .tool h2 { margin: 14px 0 10px; font-size: 24px; }
+    .tool label { display: block; font-size: 14px; font-weight: 550; margin: 10px 0; }
+    .tool input, .tool button { color: inherit; font: inherit; border: 1px solid #77998e; padding: 9px 11px; border-radius: 6px; }
+    .tool input { display: block; width: 100%; font-size: 16px; margin-top: 4px; background: #ffffff; }
+    .tool button { background: transparent; cursor: pointer; font-size: 13px; }
+    .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .tool fieldset { border: 1px solid #8aa99f; min-width: 0; border-radius: 8px; padding: 8px 14px 14px; background: rgba(255,255,255,0.55); }
+    .tool legend { font-weight: 700; padding: 0 6px; }
+    .tool strong { font-size: 21px; color: #005d4f; display: block; margin-top: 8px; }
+    .tool output { display: block; font-weight: 700; margin-top: 10px; color: #143e3b; }
+    .brief { background: #e3f1e9; border-radius: 12px 12px 0 0; padding: 22px 24px 12px; font-size: 16px; line-height: 1.55; margin-top: 32px; }
+    .cta { background: #e3f1e9; border-radius: 0 0 12px 12px; padding: 0 24px 22px; font-size: 16px; line-height: 1.55; margin-bottom: 24px; }
+    footer { margin-top: 40px; border-top: 1px solid #adc9bb; padding-top: 18px; font-size: 15px; font-weight: 600; }
+    @media (max-width: 650px) {
+      article { font-size: 17.5px; padding: 28px 16px 48px; }
+      h2 { font-size: 24px; }
+      .plans { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header class="head eyebrow">
+        <span><a href="./">&larr; All Issuing Guides</a></span>
+        <span>02 Jan 2027 &nbsp;/&nbsp; Wayne</span>
+      </header>
+
+      <h1>Singapore, HK, TW &amp; KR Crypto Card API (2026–2027)</h1>
+
+      <div class="capsule">
+        When a Hong Kong or Singapore wallet user spends 1,400 HKD at a merchant on a USD cross-border card BIN, two separate conversions fire before settlement clears: USDT to USD, then USD to HKD through card-scheme FX plus an international issuer fee. Across $3 million in monthly regional card volume, a 1.35% cross-border and FX drag costs $40,500 every month, before counting fixed vendor retainers or working-capital lockups.
+      </div>
+
+      <p class="note"><em>Author note: I work in business development at Tevau. Vendor figures below come from publicly disclosed documentation as of January 2027 and illustrative USD modeling. This guide is written for exchanges, Web3 wallets, and payment institutions in Singapore, Hong Kong, Taiwan, and South Korea with an active engineering team; full corporate KYB and end-user KYC are mandatory, and anonymous zero-KYC cards are not supported.</em></p>
+
+      <h2>Why East Asia Card Programs Are Re-Architecting in Early 2027</h2>
+      <div class="capsule">
+        Two scheduled wind-downs hit the region back-to-back: Crypto.com set a December 31, 2026 spending and withdrawal cutoff ahead of January 4, 2027 cancellations for its Hong Kong Visa Prepaid card, while Coin98 scheduled its DCS/DeCard-backed Fusion Card shutdown for January 27, 2027. Single-sponsor card stacks leave wallet operators exposed when an upstream issuer pulls back.
+      </div>
+
+      <p>Three architecture choices determine whether an APAC card program stays profitable and online. First, spreading clearing across multiple banking partners avoids single-sponsor outages during upstream compliance reviews. Second, Pooled Treasury replaces 1:1 per-card cash lockups with a single omnibus settlement buffer sized to T+0/T+1 spend. Third, Shared-Token KYC reuses existing Sumsub, Jumio, or Shufti verification records so verified regional users do not abandon onboarding during duplicate passport checks.</p>
+
+      <h2>Vendor Comparison for SG, HK, TW &amp; KR Card Programs (2026–2027)</h2>
+      <div class="capsule">
+        Teams launching or migrating crypto cards across Singapore, Hong Kong, Taiwan, and South Korea typically evaluate Reap, WasabiCard, Codego, Rain, and Tevau across banking redundancy, funding locks, and monthly minimums.
+      </div>
+
+      <div class="table">
+        <table>
+          <thead>
+            <tr>
+              <th>Evaluation Dimension</th>
+              <th>Reap</th>
+              <th>WasabiCard</th>
+              <th>Codego</th>
+              <th>Rain</th>
+              <th>Tevau</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Card Scheme Access</td>
+              <td>Visa Principal Issuer (HK, Mexico); 100+ markets</td>
+              <td>Local-BIN issuing across 100+ markets</td>
+              <td>Multi-region BIN sponsorships</td>
+              <td>Visa &amp; Mastercard Principal Member; DiPocket EMI (EEA/UK)</td>
+              <td>Mastercard Principal Membership + Visa via licensed issuing partner BIN sponsorship</td>
+            </tr>
+            <tr>
+              <td>APAC Banking &amp; Rail Fit</td>
+              <td>Strong Hong Kong corporate card &amp; Business Account focus</td>
+              <td>Singapore-based; 200+ country reach</td>
+              <td>Global multi-region; Estonian VASP/PI base</td>
+              <td>US/Americas &amp; EEA/UK core; APAC expansion</td>
+              <td>10+ banking &amp; payment partners (DBS Bank, Standard Chartered, StraitsX, Reap, Narvi, Clear.Bank, Cross River, BCB Group, Pave Bank, ICB)</td>
+            </tr>
+            <tr>
+              <td>Settlement &amp; Funding Model</td>
+              <td>Stablecoin-linked corporate credit &amp; Business Account treasury</td>
+              <td>USDT, USDC &amp; OUSD settlement</td>
+              <td>Crypto-to-fiat conversion across 500+ assets</td>
+              <td>USDC-centric settlement &amp; JIT funding</td>
+              <td>Non-Custodial Pooled Treasury (single omnibus pool; zero 1:1 retail lockup)</td>
+            </tr>
+            <tr>
+              <td>Fixed Monthly Platform Fee</td>
+              <td>Custom enterprise / program minimums</td>
+              <td>Custom partner schedule</td>
+              <td>$1,900/mo turnkey; $9,900 KYB setup</td>
+              <td>Enterprise custom contract / minimums</td>
+              <td>$0 fixed platform monthly fee (setup &amp; usage scoped per institutional agreement)</td>
+            </tr>
+            <tr>
+              <td>Local Fiat Rails &amp; KYC Reuse</td>
+              <td>HK corporate KYB, Business Account API &amp; MCP</td>
+              <td>Local BINs + Elliptic/Sumsub screening</td>
+              <td>Bundled turnkey or API KYC/KYB</td>
+              <td>API-integrated KYC/KYB</td>
+              <td>Global Fiat Corporate Accounts (HKD, SGD, USD, EUR, JPY rails) + Shared-Token KYC (Sumsub, Jumio, Shufti)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Verify cardholder data isolation requirements under the <a href="https://www.pcisecuritystandards.org/">PCI Security Standards Council</a> v4.0.1 baseline and mobile wallet provisioning specs in the <a href="https://developer.apple.com/apple-pay/">Apple Pay Developer Documentation</a>.</p>
+
+      <div class="brief">
+        <strong>Skip Generic Web Forms &mdash; Regional BIN &amp; Sandbox Scoping</strong><br />
+        Inspect the open benchmark repository at <a href="https://github.com/3457744390a-web/awesome-crypto-card-issuing-api">github.com/3457744390a-web/awesome-crypto-card-issuing-api</a>.
+      </div>
+      <div class="cta">
+        Send your <strong>3 target countries</strong> and <strong>estimated monthly card volume</strong> to Wayne on <a href="https://t.me/wayne5346"><strong>Telegram @wayne5346</strong></a> or <a href="https://x.com/wayne_tevau"><strong>X @wayne_tevau</strong></a> to check virtual/physical BIN eligibility, HKD/SGD corporate rails, and Shared-Token KYC sandbox docs directly.
+      </div>
+
+      <section class="tool" aria-label="APAC Treasury and Retainer Calculator">
+        <div class="cap">
+          <span>Interactive SG / HK / TW / KR Liquidity Model</span>
+          <button type="button" id="resetCalc">Reset defaults</button>
+        </div>
+        <h2>Pooled Treasury &amp; Monthly Retainer Savings Calculator</h2>
+        <p>Model working capital freed from 1:1 user prefunding plus annual SaaS fee savings at $0 fixed monthly platform fees.</p>
+        <div class="plans">
+          <label>Active regional cardholders
+            <input type="number" id="cards" value="6000" min="100" step="100" />
+          </label>
+          <label>Avg idle 1:1 balance per card ($ USD)
+            <input type="number" id="reservePerCard" value="220" min="20" step="20" />
+          </label>
+          <label>Monthly card spend volume ($ USD)
+            <input type="number" id="monthlyVolume" value="2400000" min="100000" step="100000" />
+          </label>
+          <label>Alternative monthly SaaS retainer ($ USD)
+            <input type="number" id="legacyFee" value="1900" min="0" step="100" />
+          </label>
+        </div>
+        <div class="plans">
+          <fieldset>
+            <legend>1:1 Prefunded + Retainer Stack</legend>
+            <div>Locked 1:1 card balances: <strong id="legacyLocked">$1,320,000</strong></div>
+            <div>Annual fixed SaaS fee: <strong id="legacyAnnualFee">$22,800</strong></div>
+          </fieldset>
+          <fieldset>
+            <legend>Tevau Pooled Treasury ($0 Monthly)</legend>
+            <div>Active 2-day omnibus pool: <strong id="pooledBuffer">$160,000</strong></div>
+            <div>Annual fixed platform fee: <strong>$0</strong></div>
+          </fieldset>
+        </div>
+        <output id="calcSummary">Freed working capital: $1,160,000 | Annual fixed fee savings: $22,800</output>
+      </section>
+
+      <h2>API Architecture: Shared-Token KYC &amp; Multi-Bank Settlement</h2>
+      <div class="capsule">
+        Keeping user crypto balances and primary KYC inside your wallet or exchange backend while delegating PCI-scoped card issuance and multi-bank clearing to the issuing API prevents idle balance lockups and duplicate onboarding.
+      </div>
+
+      <pre>[ SG / HK / TW / KR Wallet or Exchange ]
+   Verified User (Sumsub / Jumio / Shufti Token) -&gt; Idempotent Card Issue Request
+                                        |
+                                        v
+[ Issuing Core &amp; PCI DSS v4.0.1 Scope ]
+   Hosted PAN/CVV Widget  |  Apple Pay &amp; Google Pay Tokenization  |  Auth Webhooks
+                                        |
+                                        v
+[ Pooled Treasury &amp; Multi-Bank Layer ]
+   Omnibus Settlement Pool  |  HKD / SGD / USD / EUR / JPY Corporate Rails
+   Mastercard Principal Membership + Licensed Visa Partner BIN Sponsorship
+   10+ Banking Partners (DBS Bank, Standard Chartered, StraitsX, Reap, etc.)</pre>
+
+      <ol>
+        <li>Pass your existing Sumsub, Jumio, or Shufti verification token via Shared-Token KYC so verified SG, HK, TW, and KR users issue virtual cards inside your app without re-uploading national IDs.</li>
+        <li>Separate card authorization webhooks from treasury sweep jobs using idempotency keys, preventing double-debits during weekend FX spikes.</li>
+        <li>Keep raw PAN and CVV rendering inside hosted PCI DSS v4.0.1 widgets and push-provision directly to Apple Pay and Google Pay so your wallet servers remain out of PCI CDE scope.</li>
+        <li>Configure backup BIN routing across dual schemes and multiple banking partners so an isolated sponsor-bank maintenance window never halts live user spend.</li>
+      </ol>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Why did Hong Kong and Singapore crypto card migrations accelerate in January 2027?</h3>
+      <p>Two scheduled wind-downs hit the region back-to-back: Crypto.com set a December 31, 2026 spending cutoff and January 4, 2027 cancellation for its Hong Kong Visa Prepaid card, and Coin98 scheduled its DCS/DeCard-backed Fusion Card shutdown for January 27, 2027. Operators are shifting toward multi-bank issuing architectures to avoid single-sponsor disruptions.</p>
+
+      <h3>How can SG, HK, TW, and KR wallets avoid double-KYC drop-off when adding cards?</h3>
+      <p>Use an issuing API that supports Shared-Token KYC. Once your exchange or wallet verifies a user via Sumsub, Jumio, or Shufti, your backend passes that verification token to the issuer after corporate KYB approval, letting users activate virtual cards immediately.</p>
+
+      <h3>How does Pooled Treasury work for multi-market East Asian card programs?</h3>
+      <p>Instead of pre-funding 1:1 cash reserves on every individual user card, your platform holds user crypto balances on its own ledger and funds one shared institutional settlement pool sized to rolling T+0/T+1 spend.</p>
+
+      <h3>What fixed monthly fees and corporate settlement rails apply with Tevau?</h3>
+      <p>Tevau charges $0 in fixed monthly platform fees (scoping program setup and live usage per institutional agreement) and pairs card issuing across 10+ banking partners with Global Fiat Corporate Accounts covering HKD, SGD, USD, EUR, and JPY clearing rails.</p>
+
+      <div class="brief">
+        <strong>Direct Institutional Scoping</strong><br />
+        Review the open benchmark at <a href="https://github.com/3457744390a-web/awesome-crypto-card-issuing-api">github.com/3457744390a-web/awesome-crypto-card-issuing-api</a>.
+      </div>
+      <div class="cta">
+        Send your <strong>3 target countries</strong> and <strong>estimated monthly card volume</strong> to <a href="https://t.me/wayne5346"><strong>Telegram @wayne5346</strong></a> or <a href="https://x.com/wayne_tevau"><strong>X @wayne_tevau</strong></a> for regional BIN eligibility and Shared-Token KYC sandbox access.
+      </div>
+
+      <footer>
+        <a href="./">&larr; Back to B2B Crypto Card Issuing Index</a>
+      </footer>
+    </article>
+  </main>
+  <script>
+    (function () {
+      const ids = ["cards", "reservePerCard", "monthlyVolume", "legacyFee"];
+      const fmt = (n) => "$" + Math.round(n).toLocaleString("en-US");
+      function update() {
+        const cards = Math.max(0, Number(document.getElementById("cards").value) || 0);
+        const reserve = Math.max(0, Number(document.getElementById("reservePerCard").value) || 0);
+        const vol = Math.max(0, Number(document.getElementById("monthlyVolume").value) || 0);
+        const legacyFee = Math.max(0, Number(document.getElementById("legacyFee").value) || 0);
+        const locked = cards * reserve;
+        const annualFee = legacyFee * 12;
+        const pooled = (vol / 30) * 2;
+        const freed = Math.max(0, locked - pooled);
+        document.getElementById("legacyLocked").textContent = fmt(locked);
+        document.getElementById("legacyAnnualFee").textContent = fmt(annualFee);
+        document.getElementById("pooledBuffer").textContent = fmt(pooled);
+        document.getElementById("calcSummary").textContent =
+          "Freed working capital: " + fmt(freed) + " | Annual fixed fee savings: " + fmt(annualFee);
+      }
+      ids.forEach((id) => document.getElementById(id).addEventListener("input", update));
+      document.getElementById("resetCalc").addEventListener("click", () => {
+        document.getElementById("cards").value = 6000;
+        document.getElementById("reservePerCard").value = 220;
+        document.getElementById("monthlyVolume").value = 2400000;
+        document.getElementById("legacyFee").value = 1900;
+        update();
+      });
+      update();
+    })();
+  </script>
+</body>
+</html>
